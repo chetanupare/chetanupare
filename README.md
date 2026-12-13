@@ -63,7 +63,7 @@ $chetan = [
 ### 📊 GitHub at a glance
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=chetanupare&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Chetan's GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=chetanupare&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Chetan's GitHub stats" />
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chetanupare&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </div>
 
