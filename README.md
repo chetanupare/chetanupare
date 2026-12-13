@@ -1,15 +1,17 @@
 <div align="center">
 
 <a href="https://github.com/chetanupare">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2200&pause=600&color=2F80ED&center=true&vCenter=true&width=720&lines=Hi%2C+I%27m+Chetan+Upare;Senior+Software+Engineer;WordPress+%26+WooCommerce+Backends;Headless+APIs+%7C+Performance+%7C+Security" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2200&pause=600&color=2F80ED&center=true&vCenter=true&width=720&lines=Hi%2C+I%27m+Chetan+Upare;Senior+Software+Engineer;WordPress+%26+WooCommerce+Backends;Headless+APIs+%7C+Performance+%7C+Security" alt="Chetan Upare — Senior Software Engineer, WordPress and WooCommerce backends" />
 </a>
+
+Chetan Upare is a Senior Software Engineer at NeoSOFT, based in Pune, India, specialising in WordPress and WooCommerce backends, headless APIs, performance and security.
 
 **WordPress and WooCommerce backend engineer.** I take the quiet problems that slow sites down — runaway queries, post-meta swamps, plugins stepping on each other — and turn them into fast, boringly reliable systems.
 
-[![Followers](https://img.shields.io/github/followers/chetanupare?style=flat-square&logo=github&color=2F80ED)](https://github.com/chetanupare?tab=followers)
-[![WordPress Plugin](https://img.shields.io/wordpress/plugin/v/native-content-relationships?style=flat-square&logo=wordpress&color=21759B)](https://wordpress.org/plugins/native-content-relationships/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Chetan_Upare-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetan-upare/)
-[![DEV](https://img.shields.io/badge/DEV-Articles-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/chetan_upare_fe7108db049e)
+[![Chetan Upare on GitHub](https://img.shields.io/github/followers/chetanupare?style=flat-square&logo=github&color=2F80ED)](https://github.com/chetanupare?tab=followers)
+[![Native Content Relationships WordPress plugin by Chetan Upare](https://img.shields.io/wordpress/plugin/v/native-content-relationships?style=flat-square&logo=wordpress&color=21759B)](https://wordpress.org/plugins/native-content-relationships/)
+[![Chetan Upare on LinkedIn](https://img.shields.io/badge/LinkedIn-Chetan_Upare-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetan-upare/)
+[![Writing by Chetan Upare on DEV](https://img.shields.io/badge/DEV-Articles-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/chetan_upare_fe7108db049e)
 
 </div>
 
@@ -71,8 +73,8 @@ A server management panel. Merged between January and February 2026.
 
 ### 🔌 WordPress.org
 
-[![WordPress.org Profile](https://img.shields.io/badge/WordPress.org-@chetanupare-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://profiles.wordpress.org/chetanupare/)
-[![Plugin Developer](https://img.shields.io/badge/Plugin_Developer-WordPress.org-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://profiles.wordpress.org/chetanupare/)
+[![Chetan Upare on WordPress.org](https://img.shields.io/badge/WordPress.org-@chetanupare-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://profiles.wordpress.org/chetanupare/)
+[![Chetan Upare, WordPress.org Plugin Developer](https://img.shields.io/badge/Plugin_Developer-WordPress.org-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://profiles.wordpress.org/chetanupare/)
 [![Native Content Relationships](https://img.shields.io/wordpress/plugin/v/native-content-relationships?style=for-the-badge&logo=wordpress&color=21759B&label=Native%20Content%20Relationships)](https://wordpress.org/plugins/native-content-relationships/)
 
 - **Profile:** [profiles.wordpress.org/chetanupare](https://profiles.wordpress.org/chetanupare/)
@@ -119,8 +121,8 @@ Open pull requests. **Not merged, not counted as credited.**
 ### 📊 GitHub at a glance
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=chetanupare&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Chetan's GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chetanupare&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=chetanupare&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Chetan Upare GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chetanupare&layout=compact&theme=tokyonight&hide_border=true" alt="Chetan Upare top languages on GitHub" />
 </div>
 
 ---
@@ -129,14 +131,14 @@ Open pull requests. **Not merged, not counted as credited.**
 
 ### 🤝 Let's build something fast
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetan-upare/)
-[![WordPress.org](https://img.shields.io/badge/WordPress.org-Profile-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://profiles.wordpress.org/chetanupare/)
-[![DEV](https://img.shields.io/badge/DEV-Read-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/chetan_upare_fe7108db049e)
+[![Connect with Chetan Upare on LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetan-upare/)
+[![Chetan Upare WordPress.org profile](https://img.shields.io/badge/WordPress.org-Profile-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://profiles.wordpress.org/chetanupare/)
+[![Read articles by Chetan Upare on DEV](https://img.shields.io/badge/DEV-Read-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/chetan_upare_fe7108db049e)
 
 I write about WordPress architecture and why meta tables eventually fight back — [start here](https://dev.to/chetan_upare_fe7108db049e/why-acf-relationship-fields-struggle-at-scale-and-what-to-use-instead-2p81).
 
 *“Building structural efficiency, one query at a time.”*
 
-![Profile views](https://komarev.com/ghpvc/?username=chetanupare&label=Profile%20views&color=2F80ED&style=flat-square)
+![Chetan Upare GitHub profile views](https://komarev.com/ghpvc/?username=chetanupare&label=Profile%20views&color=2F80ED&style=flat-square)
 
 </div>
