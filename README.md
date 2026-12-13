@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2200&pause=600&color=2F80ED&center=true&vCenter=true&width=720&lines=Hi%2C+I%27m+Chetan+Upare;Senior+Software+Engineer;WordPress+%26+WooCommerce+Backends;Headless+APIs+%7C+Performance+%7C+Security" alt="Typing SVG" />
 </a>
 
-**I chase the quiet problems that slow websites down** — post-meta swamps, runaway queries, plugins stepping on each other — and turn them into fast, boringly reliable systems.
+**WordPress and WooCommerce backend engineer.** I take the quiet problems that slow sites down — runaway queries, post-meta swamps, plugins stepping on each other — and turn them into fast, boringly reliable systems.
 
 [![Followers](https://img.shields.io/github/followers/chetanupare?style=flat-square&logo=github&color=2F80ED)](https://github.com/chetanupare?tab=followers)
 [![WordPress Plugin](https://img.shields.io/wordpress/plugin/v/native-content-relationships?style=flat-square&logo=wordpress&color=21759B)](https://wordpress.org/plugins/native-content-relationships/)
@@ -22,23 +22,77 @@ $chetan = [
     'role'       => 'Senior Software Engineer @ NeoSOFT Technologies',
     'location'   => 'Pune, Maharashtra, India',
     'focus'      => ['WordPress', 'WooCommerce', 'Headless APIs', 'Performance', 'Security'],
-    'superpower' => 'Turning slow, tangled backends into fast, boringly reliable ones',
     'exploring'  => ['WebAuthn passkeys for WordPress', 'deterministic pagination'],
     'motto'      => 'Building structural efficiency, one query at a time.',
 ];
 ```
 
-- 🏢 Currently shipping enterprise WordPress and headless builds at **NeoSOFT Technologies**
-- 🔌 Building and maintaining open-source WordPress plugins — find me on [WordPress.org](https://profiles.wordpress.org/chetanupare/)
-- 🐛 Recently fixing real bugs upstream in **WordPress Two-Factor**, **10up ads-txt**, and **LibreSign**
+- 🔧 Merged upstream fixes in **reviactyl/panel**, **WPGraphQL for Gravity Forms** and **Laravel Blueprint**
+- 🔌 Building and maintaining open-source WordPress plugins — see [WordPress.org](https://profiles.wordpress.org/chetanupare/)
 - 📍 Pune, India — working with teams across time zones
 
-### 🚀 What I do
+### 🏆 Credited contributions
 
-- **WordPress & WooCommerce backends** — custom plugins, REST/GraphQL APIs, headless and decoupled frontends
-- **Data, fixed properly** — replacing post-meta and taxonomy workarounds with relational tables and indexed queries that stay fast as content grows
-- **Performance & security** — query optimisation, caching where it helps, prepared statements, capability checks, and escaping in the right places
-- **Developer tooling** — diagnostics and error isolation that turn “the site is down” into a named plugin and a stack trace
+Merged pull requests in other people's projects. **10 merged** across three projects.
+
+#### reviactyl/panel — 8 merged PRs
+
+A server management panel. Merged between January and February 2026.
+
+| Merged | PR | What changed |
+|---|---|---|
+| Feb 14, 2026 | [#202](https://github.com/reviactyl/panel/pull/202) | Phone responsiveness improvements and related fixes ([#182](https://github.com/reviactyl/panel/issues/182)) |
+| Feb 14, 2026 | [#194](https://github.com/reviactyl/panel/pull/194) | Customizable error pages for 403, 404 and 500 |
+| Feb 14, 2026 | [#189](https://github.com/reviactyl/panel/pull/189) | User metrics ([#164](https://github.com/reviactyl/panel/issues/164)) |
+| Feb 14, 2026 | [#188](https://github.com/reviactyl/panel/pull/188) | Server categories with drag-and-drop reordering, plus Egg filters |
+| Feb 12, 2026 | [#170](https://github.com/reviactyl/panel/pull/170) | Administrative logs and system stability improvements |
+| Feb 10, 2026 | [#157](https://github.com/reviactyl/panel/pull/157) | UI enhancements, registration system and customization options ([#137](https://github.com/reviactyl/panel/issues/137)) |
+| Feb 9, 2026 | [#154](https://github.com/reviactyl/panel/pull/154) | Default panel language setting |
+| Jan 28, 2026 | [#127](https://github.com/reviactyl/panel/pull/127) | Fix Gravatar display in the activity log |
+
+#### AxeWP/wp-graphql-gravity-forms — 1 merged PR
+
+- **[#475](https://github.com/AxeWP/wp-graphql-gravity-forms/pull/475)** — phone format properties exposed to GraphQL ([#441](https://github.com/AxeWP/wp-graphql-gravity-forms/issues/441)), merged Feb 14, 2026.
+- Credited by name in the project changelog: *“Props @chetanupare”*.
+
+#### laravel-shift/blueprint — 1 merged PR
+
+- **[#771](https://github.com/laravel-shift/blueprint/pull/771)** — PHPDoc annotations on stubs for better PHPStan support, merged Jan 27, 2026.
+
+### 📦 Featured projects
+
+| Project | What it is |
+|---|---|
+| **[Native Content Relationships](https://github.com/chetanupare/WP-Native-Content-Relationships)** | Posts, users and terms in a real relationship model instead of post meta — built for clean querying and scale. Published on [WordPress.org](https://wordpress.org/plugins/native-content-relationships/). |
+| **[BugSneakWP](https://github.com/chetanupare/BugSneakWP)** | WordPress crash monitoring: catches PHP fatals and exceptions, groups the logs, names the plugin or theme responsible, and shows the code context in wp-admin. |
+| **[product-hsn-code](https://github.com/chetanupare/product-hsn-code)** | WooCommerce plugin mapping Indian HSN tax codes to products. |
+| **[priva_shots](https://github.com/chetanupare/priva_shots)** | Private, self-hosted photo server. |
+| **[ubuntu-forest-mint-theme](https://github.com/chetanupare/ubuntu-forest-mint-theme)** | Native GNOME Shell 50 forest theme with live widgets, voice chat, Docker and a smart-home hub. |
+
+### 🔌 WordPress.org
+
+[![WordPress.org Profile](https://img.shields.io/badge/WordPress.org-@chetanupare-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://profiles.wordpress.org/chetanupare/)
+[![Plugin Developer](https://img.shields.io/badge/Plugin_Developer-WordPress.org-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://profiles.wordpress.org/chetanupare/)
+[![Native Content Relationships](https://img.shields.io/wordpress/plugin/v/native-content-relationships?style=for-the-badge&logo=wordpress&color=21759B&label=Native%20Content%20Relationships)](https://wordpress.org/plugins/native-content-relationships/)
+
+- **Profile:** [profiles.wordpress.org/chetanupare](https://profiles.wordpress.org/chetanupare/)
+- **Published plugin:** Native Content Relationships
+- **Teams:** Plugins · Core Performance · Documentation · Hosting · Support
+- **Translation:** Marathi (`mr`)
+
+### 👀 In review — awaiting maintainer merge
+
+Open pull requests. **Not merged, not counted as credited.**
+
+<!-- BEGIN RECENT CONTRIBUTIONS (generated by .github/workflows/update-contributions.yml) -->
+- **[LibreSign/libresign #9875](https://github.com/LibreSign/libresign/pull/9875)** — count distinct documents in the pagination total instead of joined signer and identify-method rows.
+- **[LibreSign/libresign #9874](https://github.com/LibreSign/libresign/pull/9874)** — deterministic document-list sorting with an id tie-breaker, so pagination cannot duplicate or skip documents.
+- **[10up/ads-txt #253](https://github.com/10up/ads-txt/pull/253)** — stop HTML-escaping served ads.txt content, which was corrupting `&` into `&amp;`.
+- **[WordPress/two-factor #925](https://github.com/WordPress/two-factor/pull/925)** — persist third-party plugin fields across the two-factor login screen, with size caps, safe escaping, and a filter.
+- **[WordPress/two-factor #924](https://github.com/WordPress/two-factor/pull/924)** — expose the existing two-factor revalidation flow to third-party plugins via an action hook.
+- **[WordPress/two-factor #916](https://github.com/WordPress/two-factor/pull/916)** — add passkeys (WebAuthn) support for passwordless login and passkey as a second factor.
+- **[Tap30/client-socket-manager #35](https://github.com/Tap30/client-socket-manager/pull/35)** — make `visibilitychange` behaviour configurable.
+<!-- END RECENT CONTRIBUTIONS -->
 
 ### 🛠️ Toolbox
 
@@ -69,30 +123,6 @@ $chetan = [
   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chetanupare&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </div>
 
-### 📦 Featured projects
-
-| Project | What it does | Stars |
-|---|---|---|
-| **[BugSneakWP](https://github.com/chetanupare/BugSneakWP)** | WordPress crash monitoring: catches PHP fatals, groups the logs, and names the plugin or theme responsible — right in wp-admin. | [![Stars](https://img.shields.io/github/stars/chetanupare/BugSneakWP?style=flat-square&color=2F80ED)](https://github.com/chetanupare/BugSneakWP) |
-| **[Native Content Relationships](https://github.com/chetanupare/WP-Native-Content-Relationships)** | Posts, users, and terms connected through a real relationship table instead of post meta. Also live on [WordPress.org](https://wordpress.org/plugins/native-content-relationships/). | [![Stars](https://img.shields.io/github/stars/chetanupare/WP-Native-Content-Relationships?style=flat-square&color=2F80ED)](https://github.com/chetanupare/WP-Native-Content-Relationships) |
-| **[product-hsn-code](https://github.com/chetanupare/product-hsn-code)** | Maps Indian HSN tax codes to WooCommerce products, with prepared SQL statements throughout. | [![Stars](https://img.shields.io/github/stars/chetanupare/product-hsn-code?style=flat-square&color=2F80ED)](https://github.com/chetanupare/product-hsn-code) |
-| **[export-pdf-wp](https://github.com/chetanupare/export-pdf-wp)** | Server-side rendering of WordPress content to clean PDFs. | [![Stars](https://img.shields.io/github/stars/chetanupare/export-pdf-wp?style=flat-square&color=2F80ED)](https://github.com/chetanupare/export-pdf-wp) |
-| **[wp-time-rewind](https://github.com/chetanupare/wp-time-rewind)** | A timeline and history diagnostic tool for local staging environments. | [![Stars](https://img.shields.io/github/stars/chetanupare/wp-time-rewind?style=flat-square&color=2F80ED)](https://github.com/chetanupare/wp-time-rewind) |
-
-### 🔧 Recent open-source contributions
-
-<!-- BEGIN RECENT CONTRIBUTIONS (generated by .github/workflows/update-contributions.yml) -->
-- **[LibreSign/libresign #9875](https://github.com/LibreSign/libresign/pull/9875)** — count distinct documents in the pagination total instead of joined signer and identify-method rows.
-- **[LibreSign/libresign #9874](https://github.com/LibreSign/libresign/pull/9874)** — deterministic document-list sorting with an id tie-breaker, so pagination cannot duplicate or skip documents.
-- **[10up/ads-txt #253](https://github.com/10up/ads-txt/pull/253)** — stop HTML-escaping served ads.txt content, which was corrupting `&` into `&amp;`.
-- **[WordPress/two-factor #925](https://github.com/WordPress/two-factor/pull/925)** — persist third-party plugin fields across the two-factor login screen, with size caps, safe escaping, and a filter.
-- **[WordPress/two-factor #924](https://github.com/WordPress/two-factor/pull/924)** — expose the existing two-factor revalidation flow to third-party plugins via an action hook.
-<!-- END RECENT CONTRIBUTIONS -->
-
-### ✍️ Writing
-
-I write about WordPress architecture, data modelling, and why meta tables eventually fight back — mostly on [DEV](https://dev.to/chetan_upare_fe7108db049e). Start here: [Why ACF Relationship Fields Struggle at Scale (And What to Use Instead)](https://dev.to/chetan_upare_fe7108db049e/why-acf-relationship-fields-struggle-at-scale-and-what-to-use-instead-2p81).
-
 ---
 
 <div align="center">
@@ -102,6 +132,8 @@ I write about WordPress architecture, data modelling, and why meta tables eventu
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetan-upare/)
 [![WordPress.org](https://img.shields.io/badge/WordPress.org-Profile-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://profiles.wordpress.org/chetanupare/)
 [![DEV](https://img.shields.io/badge/DEV-Read-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/chetan_upare_fe7108db049e)
+
+I write about WordPress architecture and why meta tables eventually fight back — [start here](https://dev.to/chetan_upare_fe7108db049e/why-acf-relationship-fields-struggle-at-scale-and-what-to-use-instead-2p81).
 
 *“Building structural efficiency, one query at a time.”*
 
