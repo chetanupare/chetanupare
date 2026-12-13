@@ -10,7 +10,7 @@ Chetan Upare is a Senior Software Engineer at NeoSOFT, based in Pune, India, spe
 
 [![Chetan Upare on GitHub](https://img.shields.io/github/followers/chetanupare?style=flat-square&logo=github&color=2F80ED)](https://github.com/chetanupare?tab=followers)
 [![Native Content Relationships WordPress plugin by Chetan Upare](https://img.shields.io/wordpress/plugin/v/native-content-relationships?style=flat-square&logo=wordpress&color=21759B)](https://wordpress.org/plugins/native-content-relationships/)
-[![Chetan Upare on LinkedIn](https://img.shields.io/badge/LinkedIn-Chetan_Upare-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetan-upare/)
+[![Chetan Upare on LinkedIn](https://img.shields.io/badge/LinkedIn-Chetan_Upare-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetanupare/)
 [![Writing by Chetan Upare on DEV](https://img.shields.io/badge/DEV-Articles-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/chetan_upare_fe7108db049e)
 
 </div>
@@ -131,7 +131,7 @@ Open pull requests. **Not merged, not counted as credited.**
 
 ### 🤝 Let's build something fast
 
-[![Connect with Chetan Upare on LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetan-upare/)
+[![Connect with Chetan Upare on LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetanupare/)
 [![Chetan Upare WordPress.org profile](https://img.shields.io/badge/WordPress.org-Profile-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://profiles.wordpress.org/chetanupare/)
 [![Read articles by Chetan Upare on DEV](https://img.shields.io/badge/DEV-Read-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/chetan_upare_fe7108db049e)
 
