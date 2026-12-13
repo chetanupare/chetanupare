@@ -8,7 +8,7 @@
 
 [![Followers](https://img.shields.io/github/followers/chetanupare?style=flat-square&logo=github&color=2F80ED)](https://github.com/chetanupare?tab=followers)
 [![WordPress Plugin](https://img.shields.io/wordpress/plugin/v/native-content-relationships?style=flat-square&logo=wordpress&color=21759B)](https://wordpress.org/plugins/native-content-relationships/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Chetan_Upare-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetanupare)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Chetan_Upare-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetan-upare/)
 [![DEV](https://img.shields.io/badge/DEV-Articles-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/chetan_upare_fe7108db049e)
 
 </div>
@@ -95,7 +95,7 @@ I write about WordPress architecture, data modelling, and why meta tables eventu
 
 ### 🤝 Let's build something fast
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetanupare)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chetan-upare/)
 [![WordPress.org](https://img.shields.io/badge/WordPress.org-Profile-21759B?style=for-the-badge&logo=wordpress&logoColor=white)](https://profiles.wordpress.org/chetanupare/)
 [![DEV](https://img.shields.io/badge/DEV-Read-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/chetan_upare_fe7108db049e)
 
