@@ -54,16 +54,16 @@ A server management panel. Merged between January and February 2026.
 
 #### AxeWP/wp-graphql-gravity-forms — 1 merged PR
 
-- **[#475](https://github.com/AxeWP/wp-graphql-gravity-forms/pull/475)** — phone format properties exposed to GraphQL ([#441](https://github.com/AxeWP/wp-graphql-gravity-forms/issues/441)), merged Feb 14, 2026.
-- Credited by name in the project changelog: *“Props @chetanupare”*.
+- **[#475](https://github.com/AxeWP/wp-graphql-gravity-forms/pull/475)** — phone format properties exposed to GraphQL ([#441](https://github.com/AxeWP/wp-graphql-gravity-forms/issues/441)), merged Feb 14, 2026. Credited by name in the project changelog: "Props @chetanupare".
 
 #### laravel-shift/blueprint — 1 merged PR
 
 - **[#771](https://github.com/laravel-shift/blueprint/pull/771)** — PHPDoc annotations on stubs for better PHPStan support, merged Jan 27, 2026.
 
 ** LibreSign/libresign — 2 merged PRs, LibreSign org member **
-- #9874 — deterministic document-list sorting with an id tie-breaker, so pagination cannot duplicate or skip documents.
-- #9875 — count distinct documents in the pagination total instead of joined signer and identify-method rows.
+
+- **[#9874](https://github.com/LibreSign/libresign/pull/9874)** — deterministic document-list sorting with an id tie-breaker, so pagination cannot duplicate or skip documents.
+- **[#9875](https://github.com/LibreSign/libresign/pull/9875)** — count distinct documents in the pagination total instead of joined signer and identify-method rows.
 
 ### 📦 Featured projects
 
