@@ -54,16 +54,30 @@ A server management panel. Merged between January and February 2026.
 
 #### AxeWP/wp-graphql-gravity-forms — 1 merged PR
 
-- **[#475](https://github.com/AxeWP/wp-graphql-gravity-forms/pull/475)** — phone format properties exposed to GraphQL ([#441](https://github.com/AxeWP/wp-graphql-gravity-forms/issues/441)), merged Feb 14, 2026. Credited by name in the project changelog: "Props @chetanupare".
+A GraphQL plugin for WordPress. Merged February 2026.
+
+| Merged | PR | What changed |
+|---|---|---|
+| Feb 14, 2026 | [#475](https://github.com/AxeWP/wp-graphql-gravity-forms/pull/475) | Phone format properties exposed to GraphQL ([#441](https://github.com/AxeWP/wp-graphql-gravity-forms/issues/441)) |
+
+> *Credited by name in the project changelog: "Props @chetanupare".*
 
 #### laravel-shift/blueprint — 1 merged PR
 
-- **[#771](https://github.com/laravel-shift/blueprint/pull/771)** — PHPDoc annotations on stubs for better PHPStan support, merged Jan 27, 2026.
+A Laravel blueprint generator. Merged January 2026.
 
-** LibreSign/libresign — 2 merged PRs, LibreSign org member **
+| Merged | PR | What changed |
+|---|---|---|
+| Jan 27, 2026 | [#771](https://github.com/laravel-shift/blueprint/pull/771) | PHPDoc annotations on stubs for better PHPStan support |
 
-- **[#9874](https://github.com/LibreSign/libresign/pull/9874)** — deterministic document-list sorting with an id tie-breaker, so pagination cannot duplicate or skip documents.
-- **[#9875](https://github.com/LibreSign/libresign/pull/9875)** — count distinct documents in the pagination total instead of joined signer and identify-method rows.
+#### LibreSign/libresign — 2 merged PRs · LibreSign org member
+
+A digital signature platform. Merged in 2026.
+
+| Merged | PR | What changed |
+|---|---|---|
+| — | [#9874](https://github.com/LibreSign/libresign/pull/9874) | Deterministic document-list sorting with an id tie-breaker, so pagination cannot duplicate or skip documents |
+| — | [#9875](https://github.com/LibreSign/libresign/pull/9875) | Count distinct documents in the pagination total instead of joined signer and identify-method rows |
 
 ### 📦 Featured projects
 
