@@ -35,7 +35,7 @@ $chetan = [
 
 ### 🏆 Credited contributions
 
-Merged pull requests in other people's projects. **10 merged** across three projects.
+Merged pull requests in other people's projects. **12 merged** across four projects.
 
 #### reviactyl/panel — 8 merged PRs
 
@@ -60,6 +60,10 @@ A server management panel. Merged between January and February 2026.
 #### laravel-shift/blueprint — 1 merged PR
 
 - **[#771](https://github.com/laravel-shift/blueprint/pull/771)** — PHPDoc annotations on stubs for better PHPStan support, merged Jan 27, 2026.
+
+** LibreSign/libresign — 2 merged PRs, LibreSign org member **
+- #9874 — deterministic document-list sorting with an id tie-breaker, so pagination cannot duplicate or skip documents.
+- #9875 — count distinct documents in the pagination total instead of joined signer and identify-method rows.
 
 ### 📦 Featured projects
 
