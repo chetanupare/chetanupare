@@ -76,8 +76,8 @@ A digital signature platform.
 
 | Merged | PR | What changed |
 |---|---|---|
-| 2026 | [#9874](https://github.com/LibreSign/libresign/pull/9874) | Deterministic document-list sorting with an id tie-breaker, so pagination cannot duplicate or skip documents |
-| 2026 | [#9875](https://github.com/LibreSign/libresign/pull/9875) | Count distinct documents in the pagination total instead of joined signer and identify-method rows |
+| Dec 19, 2026 | [#9874](https://github.com/LibreSign/libresign/pull/9874) | Deterministic document-list sorting with an id tie-breaker, so pagination cannot duplicate or skip documents |
+| Dec 19, 2026 | [#9875](https://github.com/LibreSign/libresign/pull/9875) | Count distinct documents in the pagination total instead of joined signer and identify-method rows |
 
 ### 📦 Featured projects
 
